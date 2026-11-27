@@ -1,4 +1,4 @@
-# usertour-io
+# Usertour
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,155 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-usertour-io is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://usertour.io/
+Usertour provides an open‑source, self‑hostable user onboarding platform that enables product creators to build in‑app tours, checklists, surveys, and banners quickly. The lean team focuses on sustainable, innovative solutions, offering a permissively licensed core that can be run on any infrastructure. Usertour aims to improve user experiences and empower developers with flexible, AI‑enhanced onboarding tools.
+
+**Areas:** Company · OpenSource · UserOnboarding · SaaS · DeveloperTools
+
+## Usertour on APIs.io
+
+Everything profiled for Usertour is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/usertour-io/](https://apis.io/providers/usertour-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (15)
+
+- [Usertour Analytics API](https://apis.io/apis/usertour-io/usertour-io-analytics-api/) — The Analytics API from Usertour, for analytics.
+- [Usertour Attribute definitions API](https://apis.io/apis/usertour-io/usertour-io-attribute-definitions-api/) — The Attribute definitions API from Usertour, for attribute definitions.
+- [Usertour Companies API](https://apis.io/apis/usertour-io/usertour-io-companies-api/) — The Companies API from Usertour, for companies.
+- [Usertour Content API](https://apis.io/apis/usertour-io/usertour-io-content-api/) — The Content API from Usertour, for content.
+- [Usertour Content versions API](https://apis.io/apis/usertour-io/usertour-io-content-versions-api/) — The Content versions API from Usertour, for content versions.
+- [Usertour Environments API](https://apis.io/apis/usertour-io/usertour-io-environments-api/) — The Environments API from Usertour, for environments.
+- [Usertour Event definitions API](https://apis.io/apis/usertour-io/usertour-io-event-definitions-api/) — The Event definitions API from Usertour, for event definitions.
+- [Usertour Events API](https://apis.io/apis/usertour-io/usertour-io-events-api/) — The Events API from Usertour, for events.
+- [Usertour Localizations API](https://apis.io/apis/usertour-io/usertour-io-localizations-api/) — The Localizations API from Usertour, for localizations.
+- [Usertour Me API](https://apis.io/apis/usertour-io/usertour-io-me-api/) — The Me API from Usertour, for me.
+- [Usertour Segments API](https://apis.io/apis/usertour-io/usertour-io-segments-api/) — The Segments API from Usertour, for segments.
+- [Usertour Sessions API](https://apis.io/apis/usertour-io/usertour-io-sessions-api/) — The Sessions API from Usertour, for sessions.
+- [Usertour Themes API](https://apis.io/apis/usertour-io/usertour-io-themes-api/) — The Themes API from Usertour, for themes.
+- [Usertour Users API](https://apis.io/apis/usertour-io/usertour-io-users-api/) — The Users API from Usertour, for users.
+- [Usertour Webhooks API](https://apis.io/apis/usertour-io/usertour-io-webhooks-api/) — The Webhooks API from Usertour, for webhooks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Usertour Io Webhooks](https://apis.io/asyncapis/usertour-io/usertour-io-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Usertour Agentic Access](https://apis.io/agentic-access/usertour-io/usertour-io-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ContentDto](https://apis.io/schemas/usertour-io/usertour-io-content-dto/)
+- [CreateThemeBodyDto](https://apis.io/schemas/usertour-io/usertour-io-create-theme-body-dto/)
+- [ListContentResponseDto](https://apis.io/schemas/usertour-io/usertour-io-list-content-response-dto/)
+- [ListContentVersionsResponseDto](https://apis.io/schemas/usertour-io/usertour-io-list-content-versions-response-dto/)
+- [UpdateThemeBodyDto](https://apis.io/schemas/usertour-io/usertour-io-update-theme-body-dto/)
+- [UpdateVersionBodyDto](https://apis.io/schemas/usertour-io/usertour-io-update-version-body-dto/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Usertour Io Context](https://apis.io/jsonld/usertour-io/usertour-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Usertour API Rules](https://apis.io/rules/usertour-io/usertour-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Usertour Authentication](https://apis.io/security/usertour-io/usertour-io-authentication/)
+- [Usertour Domain Security](https://apis.io/security/usertour-io/usertour-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Usertour Plans Pricing](https://apis.io/plans/usertour-io/usertour-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://usertour.io/)
+- [Documentation](https://docs.usertour.io)
+- [Getting started](https://docs.usertour.io/build-onboarding-with-ai)
+- [API reference](https://docs.usertour.io/llms.txt)
+- [Pricing](https://www.usertour.io/pricing)
+- [Changelog](https://docs.usertour.io/changelog/2026)
+- [Blog](https://www.usertour.io/blog)
+- [Terms of service](https://www.usertour.io/terms)
+- [Privacy policy](https://www.usertour.io/privacy)
+- [GitHub](https://github.com/usertour)
+
+## API Evangelist rating
+
+**Kin Score 59.0** — strong · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 64.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 66.0 |
+| Access clarity | 48.5 |
+
+**Agent readiness 60.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/usertour-io/](https://apis.io/providers/usertour-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Usertour: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/usertour-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
